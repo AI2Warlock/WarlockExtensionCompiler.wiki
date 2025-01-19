@@ -20,7 +20,7 @@
 
 10. It will build for a few minutes
 
-11. Once it has the green check mark, head over it
+11. Once it has the green check mark, head over it, Click details
 
 12. Click Upload Build Artifacts
 
