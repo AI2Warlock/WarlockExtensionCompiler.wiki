@@ -216,3 +216,5 @@ Both scripts serve the same purpose but are written for different operating syst
 By following this guide, you can efficiently automate the task of moving your project folders, Java files, and picture files using either a batch file (on Windows) or a shell script (on Linux/macOS). Both scripts are easy to run and will ensure your project files are correctly migrated to the appropriate destination.
 
 ---
+
+**[Part 2 - How to Migrate](https://github.com/philippinedeveloper/WarlockExtensionCompiler/wiki/How-to-Migrate-(Part-2))**
