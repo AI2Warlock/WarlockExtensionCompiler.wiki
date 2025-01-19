@@ -2,7 +2,7 @@
 
 1. Click the Use this template button
 
-2. Once you clicked Use this template option, head over to Create a new repository
+2. Once you clicked Use this template button, head over to Create a new repository
 
 3. Head over to appinventor, click components, src, ph/bxtdev then HelloWorld, click the 3 dots, then click Delete Directory
 
@@ -14,7 +14,7 @@
 
 7. Click Create A New Project button
 
-8. Highlight your code and Copy and paste your code from Niotron IDE, to the Github file editor.
+8. Highlight your code and Copy and paste your code from Niotron IDE, to the Github file editor where you edit your extension's java file.
 
 9. Click Commit changes
 
