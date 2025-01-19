@@ -4,7 +4,7 @@
 
 2. Once you clicked Use this template option, head over to Create a new repository
 
-3. Head over to HelloWorld, click the 3 dots, then click Delete Directory
+3. Head over to appinventor, click components, src, ph/bxtdev then HelloWorld, click the 3 dots, then click Delete Directory
 
 4. Then click Commit changes
 
