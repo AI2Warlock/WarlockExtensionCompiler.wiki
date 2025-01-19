@@ -1,8 +1,10 @@
 # How to Migrate (Part 2)
 
-NOTE: When you are using Warlock
+You need to copy some things when you are successfully done migrating, head to your src folder, packages (2/3/4 folders), then go to Java file.
 
-Add these, you can edit them later:
+# What to copy?
+
+Copy these, you can edit them later:
 
 <pre><code>
 @DesignerComponent(      
