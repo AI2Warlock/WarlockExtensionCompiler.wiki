@@ -78,14 +78,14 @@ pause
 
 * 3. Save the file with the .bat extension, e.g., migration.bat.
 
-Step 2: Run the Batch File
-* 1. Navigate to the location where the .bat file is saved.
-* 2. Double-click the batch file to run it.
-* 3. The script will prompt you for:
-* * The project folder (where your extension's src folder is located).
-* * The Warlock Extension Compiler path.
-* * The picture file you want to move to the aiwebres folder.
-* * Enter the requested paths and the script will automatically move the project folders, Java files, and the picture file to the designated destination.
+* Step 2: Run the Batch File
+* * 1. Navigate to the location where the .bat file is saved.
+* * 2. Double-click the batch file to run it.
+* * 3. The script will prompt you for:
+* * *  The project folder (where your extension's src folder is located).
+* * *  The Warlock Extension Compiler path.
+* * * The picture file you want to move to the aiwebres folder.
+* * * Enter the requested paths and the script will automatically move the project folders, Java files, and the picture file to the designated destination.
 
 2. Running the Shell Script (.sh) on Linux/macOS
 
@@ -159,7 +159,7 @@ fi
 ```
 * 3. Save the file as migration.sh
 
-* * Step 2: Make the Script Executable
+* Step 2: Make the Script Executable
 * * * 1. Open a terminal.
 * * * 2. Navigate to the directory where the .sh file is saved.
 * * * 3. Run the following command to make the script executable:
