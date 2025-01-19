@@ -1,4 +1,4 @@
-# How to build extensions?
+* How to build extensions?
 
 1. Click the Use this template option
 
@@ -10,11 +10,11 @@
 
 5. Now create a new directory using this convention by typing in the Name your file input, e.g. ph/bxtdev/HelloWorld/HelloWorld.java
 
-6. Then head over to Niotron IDE, to write your code.
+6. Then head over to [[https://ide.niotron.com][Niotron IDE]], to write your code (You are NOT trying to compile with Niotron IDE, beginners! You are trying to compile with *Warlock*)
 
 7. Click Create A New Project button
 
-8. Copy and paste your code from Niotron IDE, to the Github file editor.
+8. Highlight your code and Copy and paste your code from Niotron IDE, to the Github file editor.
 
 9. Click Commit changes
 
@@ -30,5 +30,5 @@
 
 15. Click Extract All, Then click Extract
 
-16. In just a few seconds, You have your aix file! Congratulations for creating your first extension using **Warlock**!
+16. In just a few seconds, You have your aix file! Congratulations for creating your first extension using *Warlock*!
 
