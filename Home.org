@@ -1,6 +1,6 @@
 * How to build extensions?
 
-1. Click the Use this template option
+1. Click the Use this template button
 
 2. Once you clicked Use this template option, head over to Create a new repository
 
