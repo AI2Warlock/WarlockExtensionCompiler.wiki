@@ -7,9 +7,9 @@ Here is the corrected version of your guide with proper markdown formatting:
 This guide will walk you through the process of using both a batch file (.bat) on Windows and a shell script (.sh) on Linux/macOS. Both scripts help automate the migration of project folders and Java files and move a picture file to the appropriate destination.
 
 ### Contents:
-1. [[Running the Batch File (.bat) on Windows](https://chatgpt.com/c/678cf54d-f78c-8003-8e76-11499d032fb5#1-running-the-batch-file-bat-on-windows)](#1-running-the-batch-file-bat-on-windows)
-2. [[Running the Shell Script (.sh) on Linux/macOS](https://chatgpt.com/c/678cf54d-f78c-8003-8e76-11499d032fb5#2-running-the-shell-script-sh-on-linuxmacos)](#2-running-the-shell-script-sh-on-linuxmacos)
-3. [[Explanation of Script Functionality](https://chatgpt.com/c/678cf54d-f78c-8003-8e76-11499d032fb5#3-explanation-of-script-functionality)](#3-explanation-of-script-functionality)
+1. Running the Batch File (.bat) on Windows
+2. Running the Shell Script (.sh) on Linux/macOS
+3. Explanation of Script Functionality
 
 ---
 
