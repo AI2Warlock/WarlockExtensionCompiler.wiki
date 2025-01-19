@@ -1,8 +1,4 @@
-Here is the corrected version of your guide with proper markdown formatting:
-
----
-
-# How to Migrate
+# How to Migrate?
 
 This guide will walk you through the process of using both a batch file (.bat) on Windows and a shell script (.sh) on Linux/macOS. Both scripts help automate the migration of project folders and Java files and move a picture file to the appropriate destination.
 
