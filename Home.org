@@ -31,8 +31,3 @@
 15. Click Extract All, Then click Extract
 
 16. In just a few seconds, You have your aix file! Congratulations for creating your first extension using *Warlock*!
-
-* Additional:
-
-To keep in the icon, DO NOT DELETE the HelloWorld extension source code, type: appinventor/components/src/ph/bxtdev/HelloWorld/aiwebres/icon.png.
-
